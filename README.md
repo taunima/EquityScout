@@ -18,6 +18,13 @@ Instructions for using the software:
 3. Type a ticker (e.x. AAPL) in the search bar and click **Add**. Click a stock to open its notes and trade journal.
 4. To stop the app, press **Control + C** in the terminal.
 
+Instructions for using networking software:
+
+1. In the terminal of the project folder, run `python3 socket_server.py`
+2. Open another terminal from the same folder and run `python3 socket_client.py`
+3. From the terminal of the client type one of these commands: help, list, quote <ticker>, notes <ticker>
+4. If you are done you may be able to disconnect the client by typing quit and the server can wait or be shut down from it's terminal by pressing **Control + C**
+
 ## Development Environment
 
 To recreate the development environment, you need the following software and/or libraries with the specified versions:
