@@ -1,6 +1,6 @@
 # EquityScout
 
-Creating a watchlist that has a cloud database that will allow me to track, edit and delete stocks that I am interested in.
+Creating a stock market watchlist that has a cloud database that will allow me to track, edit and delete stocks that I am interested in.
 
 ## Instructions for Build and Use
 
